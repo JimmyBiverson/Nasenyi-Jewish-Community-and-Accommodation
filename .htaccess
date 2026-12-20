@@ -1,0 +1,10 @@
+
+Options -Indexes
+
+
+# Route this domain through Laravel's public directory.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP_HOST} ^(?:www\.)?nasenyijewishcommunity\.or\.ug(?::[0-9]+)?$ [NC]
+    RewriteRule ^(?!public(?:/|$)|\.well-known/(?:acme-challenge|pki-validation)(?:/|$))(.*)$ public/$1 [L]
+</IfModule>
